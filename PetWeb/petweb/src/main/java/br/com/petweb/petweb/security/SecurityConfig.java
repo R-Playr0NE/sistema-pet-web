@@ -41,7 +41,9 @@ public class SecurityConfig {
                                                 // =========================
 
                                                 .requestMatchers(
-                                                                "/produtos/**")
+                                                                "/admin/**",
+                                                                "/produtos/**",
+                                                                "/animais/consulta/**")
                                                 .hasRole("ADMIN")
 
                                                 .requestMatchers(

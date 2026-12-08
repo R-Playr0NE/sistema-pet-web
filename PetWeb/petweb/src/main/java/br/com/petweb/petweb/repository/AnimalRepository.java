@@ -19,6 +19,9 @@ public interface AnimalRepository extends JpaRepository<Animal, Integer> {
             FROM Animal a
             WHERE a.cliente IS NOT NULL
             """)
-            List<ClienteAnimalDTO> buscarClienteAnimal();
+    List<ClienteAnimalDTO> buscarClienteAnimal();
+    // Suposto método para contar os dados para mandar para os gráficos da chart.js usando JPQL
+    @Query("SELECT COUNT(a) FROM Animal a")
+    Long contarAnimais();
 
 }

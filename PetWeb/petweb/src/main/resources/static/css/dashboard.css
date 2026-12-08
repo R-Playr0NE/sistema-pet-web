@@ -1,0 +1,95 @@
+/* Fundo da Dashboard */
+body {
+    background-color: #fff5fa;
+}
+
+/* Cards de estatísticas */
+.dashboard-card {
+    border-radius: 16px;
+    transition: transform 0.2s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+}
+
+.dashboard-card .card-body {
+    padding: 22px;
+}
+
+.dashboard-card i {
+    font-size: 28px;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.dashboard-card h6 {
+    color: #666;
+    font-weight: 600;
+}
+
+.dashboard-card h2 {
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+/* Cores dos cards */
+.card-clientes {
+    border-left: 5px solid #ec4899 !important;
+}
+
+.card-clientes i {
+    color: #ec4899;
+}
+
+.card-animais {
+    border-left: 5px solid #22c55e !important;
+}
+
+.card-animais i {
+    color: #22c55e;
+}
+
+.card-veterinarios {
+    border-left: 5px solid #a855f7 !important;
+}
+
+.card-veterinarios i {
+    color: #a855f7;
+}
+
+.card-consultas {
+    border-left: 5px solid #3b82f6 !important;
+}
+
+.card-consultas i {
+    color: #3b82f6;
+}
+
+.card-produtos {
+    border-left: 5px solid #f59e0b !important;
+}
+
+.card-produtos i {
+    color: #f59e0b;
+}
+
+/* Cards dos gráficos */
+.chart-card {
+    border-radius: 16px;
+}
+
+.chart-container {
+    position: relative;
+    width: 100%;
+    height: 320px;
+}
+
+/* Responsividade */
+@media (max-width: 576px) {
+
+    .chart-container {
+        height: 260px;
+    }
+
+}

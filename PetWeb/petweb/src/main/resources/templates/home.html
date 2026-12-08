@@ -83,6 +83,24 @@
                             <i class="bi bi-bar-chart-line"></i>
                         </a>
                     </div>
+                    <!-- Dashboard: somente ADMIN -->
+                    <div sec:authorize="hasRole('ADMIN')">
+
+                        <a href="/admin/dashboard" class="btn btn-lg w-100 btn-dashboard">
+
+                            <i class="bi bi-stars dashboard-stars"></i>
+
+                            <i class="bi bi-speedometer2 dashboard-icon"></i>
+
+                            Dashboard Administrativa
+
+                            <i class="bi bi-heart-fill dashboard-heart"></i>
+
+                            <i class="bi bi-stars dashboard-stars"></i>
+
+                        </a>
+
+                    </div>
                 </div>
 
             </div>
